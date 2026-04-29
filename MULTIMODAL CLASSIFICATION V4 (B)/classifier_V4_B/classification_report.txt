@@ -1,0 +1,18 @@
+Ablation-B: Mask Guidance ONLY, no SE block
+Test Loss     : 1.6934
+Test Accuracy : 0.8583
+Test Macro F1 : 0.7689
+
+              precision    recall  f1-score   support
+
+       akiec     0.8125    0.7959    0.8041        49
+         bcc     0.8471    0.9351    0.8889        77
+         bkl     0.7895    0.8182    0.8036       165
+          df     0.2778    0.8824    0.4225        17
+         mel     0.5983    0.8383    0.6983       167
+          nv     0.9841    0.8618    0.9189      1006
+        vasc     0.7333    1.0000    0.8462        22
+
+    accuracy                         0.8583      1503
+   macro avg     0.7204    0.8760    0.7689      1503
+weighted avg     0.8956    0.8583    0.8698      1503

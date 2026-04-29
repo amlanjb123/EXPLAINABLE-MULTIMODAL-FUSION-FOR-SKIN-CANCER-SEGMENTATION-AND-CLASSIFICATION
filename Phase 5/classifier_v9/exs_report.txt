@@ -1,0 +1,6 @@
+EXS Report — v5 (fix I-6: entropy on normalised attention)
+=============================================
+EXS: 0.5185
+IoU_attn_mask: 0.8966
+Entropy_norm: 0.8597
+Focus_quality: 0.1403

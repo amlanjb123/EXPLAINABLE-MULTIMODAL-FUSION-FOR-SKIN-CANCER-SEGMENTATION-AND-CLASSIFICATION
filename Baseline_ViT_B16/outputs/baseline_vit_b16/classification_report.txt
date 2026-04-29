@@ -1,0 +1,20 @@
+Baseline: ViT-B/16
+Backbone: vit_base_patch16_224 (ImageNet-21k pretrained)
+Feature dim: 768
+Test Loss     : 1.7963
+Test Accuracy : 0.8776
+Test Macro F1 : 0.7613
+
+              precision    recall  f1-score   support
+
+       akiec     0.8864    0.7959    0.8387        49
+         bcc     0.8974    0.9091    0.9032        77
+         bkl     0.8846    0.8364    0.8598       165
+          df     0.1720    0.9412    0.2909        17
+         mel     0.7987    0.7126    0.7532       167
+          nv     0.9672    0.9095    0.9375      1006
+        vasc     0.5946    1.0000    0.7458        22
+
+    accuracy                         0.8776      1503
+   macro avg     0.7430    0.8721    0.7613      1503
+weighted avg     0.9188    0.8776    0.8934      1503

@@ -1,0 +1,17 @@
+v5 calibrated  DF threshold=0.77
+Macro F1 default   : 0.5579
+Macro F1 calibrated: 0.6520
+
+              precision    recall  f1-score   support
+
+       akiec     0.4937    0.7959    0.6094        49
+         bcc     0.6250    0.8442    0.7182        77
+         bkl     0.4610    0.8242    0.5913       165
+          df     0.8750    0.8235    0.8485        17
+         mel     0.4486    0.6527    0.5317       167
+          nv     0.9899    0.6809    0.8068      1006
+        vasc     0.2973    1.0000    0.4583        22
+
+    accuracy                         0.7119      1503
+   macro avg     0.5986    0.8031    0.6520      1503
+weighted avg     0.8254    0.7119    0.7370      1503

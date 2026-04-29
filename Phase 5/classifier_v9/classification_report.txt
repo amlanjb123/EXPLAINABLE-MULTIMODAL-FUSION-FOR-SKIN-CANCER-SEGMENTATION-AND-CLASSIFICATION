@@ -1,0 +1,22 @@
+Model         : SkinLesionClassifier v5
+Architecture  : Swin-B + Mask-Guided FPN + SE Block + ACL
+ACL lambda    : 0.2 (warmup 5 ep)
+Test Loss     : 1.6792
+Test Accuracy : 0.8709
+Test Macro F1 : 0.7666
+Balanced Acc  : 0.8648
+Macro AUC     : 0.9430
+
+              precision    recall  f1-score   support
+
+       akiec     0.8780    0.7347    0.8000        49
+         bcc     0.8750    0.9091    0.8917        77
+         bkl     0.8092    0.8485    0.8284       165
+          df     0.1786    0.8824    0.2970        17
+         mel     0.7213    0.7904    0.7543       167
+          nv     0.9792    0.8887    0.9317      1006
+        vasc     0.7586    1.0000    0.8627        22
+
+    accuracy                         0.8709      1503
+   macro avg     0.7429    0.8648    0.7666      1503
+weighted avg     0.9110    0.8709    0.8861      1503
